@@ -1,14 +1,13 @@
 # Environment
 
-- Codex runs locally on Windows.
-- Local project path is C:\Projects\meteors-band-website.
-- Future Ubuntu SSH alias may be ubuntu01.
-- Future Ubuntu project path may be /home/odbjegli/projects/meteors-band-website.
-- Do not connect to Ubuntu unless explicitly requested.
+- The site is published by GitHub Pages from `main`; GitHub is the only copy.
+- Edits are made through Claude (since 29 Nov 2026); there is no permanent local working copy.
+- If a local copy is needed, clone it fresh and run `git pull` before editing.
+- The site is not hosted on the home lab servers; do not connect to Ubuntu unless explicitly requested.
 
 # Working method
 
-- Create and test changes locally first.
+- Create and preview changes before committing; show the preview before asking to push.
 - Run git status before significant changes.
 - Show git diff after changes.
 - Do not commit unless explicitly requested.

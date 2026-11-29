@@ -36,15 +36,10 @@ meteors-band-website/
     └── main.js
 ```
 
-## Preview on Windows
+## Preview
 
-From the project folder, run:
-
-```powershell
-Start-Process .\index.html
-```
-
-The website works directly from the local file system.
+The website works directly from the local file system: open `index.html` in a
+browser (on Windows: `Start-Process .\index.html` from the project folder).
 
 ## Editing Guide
 
@@ -81,9 +76,18 @@ The repository `odbjegli/meteors-band-website` is public, and GitHub Pages
 publishes the `main` branch from the root folder. There is no build step:
 whatever is on `main` is the live site.
 
-Working copy on Windows: `C:\Projects\meteors-band-website`.
+Changes are made with Claude: it edits this repository, shows a preview, and
+commits and pushes (author `odbjegli`) only after approval. There is no
+permanent local working copy; GitHub is the source of truth.
 
-To publish a change:
+To work on a local copy instead:
+
+```powershell
+git clone https://github.com/odbjegli/meteors-band-website.git
+cd meteors-band-website
+```
+
+To publish a change from a local copy (run `git pull` first):
 
 ```powershell
 git status                      # see what changed
