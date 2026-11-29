@@ -65,15 +65,15 @@ To change colors, edit the CSS variables near the top of `css/styles.css`.
 
 To replace images, add new files to `assets/images/`, preserve useful aspect ratios, update image paths in `index.html`, and keep meaningful `alt` text. Do not overwrite the supplied artwork unless that is an intentional approved change.
 
-To add band members, duplicate or remove `.member-card` blocks in the Band section of `index.html`. Replace the placeholder name, role, biography, social link, and optional avatar/photo.
+Band members (currently Aneta on drums, Bruno on bass, Martin on guitar) are `.member-card` blocks in the Band section of `index.html`; duplicate or remove a block to change the line-up, and update each card's name, role, bio, social link and optional photo.
 
 To add music files, place MP3 files in `assets/audio/`, then replace the placeholder buttons in the Music section with real audio links or accessible audio controls. Avoid adding broken `<audio>` elements before sources exist.
 
-To add YouTube links, replace the `https://example.com/...` placeholder links in the Media and Contact sections with official URLs. Do not embed videos until official URLs are supplied.
+To add YouTube links, replace the `https://example.com/...` placeholder links in the Live & Booking section with official URLs. Do not embed videos until official URLs are supplied.
 
-To add concert dates, use the commented event pattern in the Live section of `index.html`. Only add confirmed dates, venues, cities, and ticket links.
+To add concert dates, use the commented event pattern in the Live & Booking section of `index.html`. Only add confirmed dates, venues, cities, and ticket links.
 
-To update booking details, search for `booking@example.com` in `index.html` and replace it with the official booking email.
+To update booking details, search for `booking@example.com` in `index.html` (it appears 3 times) and replace it with the official booking email.
 
 ## Publishing (GitHub Pages)
 
@@ -105,10 +105,9 @@ Commits use the author name `odbjegli` with the GitHub noreply email.
 
 ## Still to fill in
 
-- Social links (`https://example.com/...`) in the Media and Contact sections
-- `booking@example.com`
-- Band member cards (names, roles, photos)
-- Music buttons (no audio files yet)
+- Social links (`https://example.com/...`): the Live & Booking section, "Follow the Signal" and each band member's "Connect with the crew" link
+- Music: the three Play buttons show "Audio sample coming soon." until audio files are added
+- Booking email: `booking@example.com` is a placeholder (example.com is reserved for examples, so mail can never reach anyone); replace it with the band's real address
 
 Newer artwork is kept outside the repo; add pictures to `assets/images/` only
 when they are used on the site.
