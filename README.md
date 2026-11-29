@@ -1,6 +1,8 @@
 # METEORS Band Website
 
-Static website for METEORS, a modern rock, funk, pop, and groove-based band. The site uses the supplied METEORS artwork as its visual foundation and is ready for later deployment to an Ubuntu/Nginx server.
+Static website for METEORS, a modern rock, funk, pop, and groove-based band. The site uses the supplied METEORS artwork as its visual foundation and is published with GitHub Pages:
+
+**Live site:** https://odbjegli.github.io/meteors-band-website/
 
 ## Technology
 
@@ -16,6 +18,7 @@ meteors-band-website/
 ├── AGENTS.md
 ├── README.md
 ├── .gitignore
+├── .nojekyll        (tells GitHub Pages to serve the files as they are)
 ├── index.html
 ├── assets/
 │   ├── README.md
@@ -72,22 +75,43 @@ To add concert dates, use the commented event pattern in the Live section of `in
 
 To update booking details, search for `booking@example.com` in `index.html` and replace it with the official booking email.
 
-## GitHub Repository
+## Publishing (GitHub Pages)
 
-To create a private GitHub repository later, create the private repo on GitHub first, then add its remote locally.
+The repository `odbjegli/meteors-band-website` is public, and GitHub Pages
+publishes the `main` branch from the root folder. There is no build step:
+whatever is on `main` is the live site.
 
-Common Git commands:
+Working copy on Windows: `C:\Projects\meteors-band-website`.
+
+To publish a change:
 
 ```powershell
-git status
+git status                      # see what changed
+Start-Process .\index.html      # check it locally first
 git add .
-git commit -m "Add METEORS static website"
-git branch -M main
-git remote add origin YOUR_PRIVATE_REPOSITORY_URL
-git push -u origin main
+git commit -m "Describe the change"
+git push                        # the live site updates within a minute or two
 ```
 
-Deployment should be configured separately.
+To undo a published change, revert its commit and push again:
+
+```powershell
+git log --oneline -5
+git revert <commit>
+git push
+```
+
+Commits use the author name `odbjegli` with the GitHub noreply email.
+
+## Still to fill in
+
+- Social links (`https://example.com/...`) in the Media and Contact sections
+- `booking@example.com`
+- Band member cards (names, roles, photos)
+- Music buttons (no audio files yet)
+
+Newer artwork is kept outside the repo; add pictures to `assets/images/` only
+when they are used on the site.
 
 ## Optional Image Optimization
 
